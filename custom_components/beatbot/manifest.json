@@ -10,5 +10,5 @@
   "issue_tracker": "https://github.com/wcarty/beatbot_ha/issues",
   "loggers": ["beatbot_cloud"],
   "requirements": ["beatbot-cloud==0.4.4"],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
